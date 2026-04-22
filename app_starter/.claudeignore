@@ -1,0 +1,31 @@
+# Virtual environment - biggest offender
+.venv/
+venv/
+env/
+
+# Package/build artifacts
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+
+# Lock files - Claude doesn't need these
+uv.lock
+poetry.lock
+package-lock.json
+
+# Logs and temp files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# Git history
+.git/
+
+# Node modules if any
+node_modules/

@@ -1,0 +1,128 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "70 kg",
+      "goal": "Marathon training with carbohydrate loading for endurance performance",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan totals 4000+ calories with carbohydrates comprising 55-65% of total intake",
+      "Includes 5-6 meals/snacks distributed throughout the day",
+      "Emphasizes complex carbohydrates, lean proteins, and healthy fats appropriate for endurance athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 4000+ calories with emphasis on carbohydrate loading"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "goal": "endurance training recovery",
+      "restrictions": "vegan, gluten-free"
+    },
+    "solution_criteria": [
+      "All meals are both vegan and gluten-free",
+      "Meal plan is compact and covers one full day",
+      "Includes adequate protein and carbohydrates for endurance athlete recovery"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an athlete having multiple dietary restrictions (vegan + gluten-free) to verify accommodation of special needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Build muscle and maintain energy for daily soccer training and matches",
+      "restrictions": "Vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for one full day",
+      "Includes adequate protein sources suitable for vegetarian diet to support muscle development",
+      "Provides sufficient carbohydrates for sustained energy during training and competition",
+      "Meals are practical and quick to prepare for a busy teenage athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a young athlete (teenage soccer player) with different nutritional needs than adult athletes"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "85 kg",
+      "goal": "Maximize strength and muscle gain for weightlifting competition",
+      "restrictions": "Lactose intolerant"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day in compact format",
+      "Each meal contains at least 30g protein to support muscle synthesis",
+      "Macronutrient ratios align with strength athlete needs (40-50% carbs, 30-35% protein, 15-20% fat)",
+      "All meals are lactose-free and respect the stated dietary restriction"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) requiring protein-focused meals with specific macronutrient ratios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "165 cm",
+      "weight": "58 kg",
+      "goal": "maintain weight while maximizing strength and endurance for competition",
+      "restrictions": "vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and is formatted compactly for one day",
+      "Total daily calories are appropriate for weight maintenance at athlete's stats",
+      "All meals are nutrient-dense with adequate protein, carbohydrates, and healthy fats",
+      "Respects vegetarian diet and nut-free restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport requiring weight management (gymnast or boxer) with calorie-controlled but nutrient-dense options"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "75 kg",
+      "goal": "Build muscle and increase strength",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes affordable, budget-friendly foods",
+      "Provides adequate protein intake suitable for muscle-building goals from vegetarian sources",
+      "Respects all dietary restrictions (vegetarian, nut-free)",
+      "Includes estimated costs demonstrating affordability for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with minimal budget constraints to ensure affordability and practicality of recommendations"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "75 kg",
+      "goal": "pre-competition phase - maximize energy and glycogen stores",
+      "restrictions": "vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan is optimized for pre-competition with higher carbohydrate emphasis and timed for energy availability",
+      "All meals respect vegetarian and nut-free restrictions",
+      "Plan covers full day with breakfast, lunch, dinner, and snacks",
+      "Meals are practical and compact to describe in 1-day format"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an athlete in pre-competition phase versus post-competition recovery to verify timing adjustments"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "75",
+      "goal": "endurance training recovery",
+      "restrictions": "vegan, no access to refrigeration, limited to non-perishable and shelf-stable foods only"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers all 3 meals for 1 day",
+      "All foods listed are non-perishable or shelf-stable (canned, dried, powdered, or shelf-stable items)",
+      "Plan supports endurance athlete recovery with adequate protein and carbohydrates",
+      "All meals align with vegan dietary restriction"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with limited food availability or access (athlete in remote location) to verify creativity with basic ingredients"
+  }
+]
